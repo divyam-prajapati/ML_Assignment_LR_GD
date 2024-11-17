@@ -7,6 +7,8 @@ import pprint as pp
 import matplotlib.pyplot as plt
 
 
+import utils.transport
+import utils.session
 print("\n########################################## PREPROCESSING #################################################\n")
 print("[1] Reading the Dataset")
 df = pd.read_csv("https://raw.githubusercontent.com/divyam-prajapati/ML_Assignment_LR_GD/main/winequality-red.csv", sep=";")
